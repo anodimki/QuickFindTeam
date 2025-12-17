@@ -1,0 +1,74 @@
+[
+  {
+    "id": 101,
+    "firstName": "Sarah",
+    "lastName": "Connor",
+    "email": "sarah.connor@acmecorp.com",
+    "jobTitle": "Security Lead",
+    "department": "Operations",
+    "imageUrl": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "id": 102,
+    "firstName": "Kyle",
+    "lastName": "Reese",
+    "email": "kyle.reese@acmecorp.com",
+    "jobTitle": "Systems Analyst",
+    "department": "IT",
+    "imageUrl": "https://i.pravatar.cc/150?img=2"
+  },
+  {
+    "id": 103,
+    "firstName": "Miles",
+    "lastName": "Dyson",
+    "email": "miles.dyson@acmecorp.com",
+    "jobTitle": "Director of Research",
+    "department": "R&D",
+    "imageUrl": "https://i.pravatar.cc/150?img=3"
+  },
+  {
+    "id": 104,
+    "firstName": "Marcus",
+    "lastName": "Wright",
+    "email": "marcus.wright@acmecorp.com",
+    "jobTitle": "Hybrid Specialist",
+    "department": "R&D",
+    "imageUrl": "https://i.pravatar.cc/150?img=4"
+  },
+  {
+    "id": 105,
+    "firstName": "John",
+    "lastName": "Connor",
+    "email": "john.connor@acmecorp.com",
+    "jobTitle": "Junior Developer",
+    "department": "IT",
+    "imageUrl": "https://i.pravatar.cc/150?img=5"
+  },
+  {
+    "id": 106,
+    "firstName": "Grace",
+    "lastName": "Harper",
+    "email": "grace.harper@acmecorp.com",
+    "jobTitle": "Augmentation Specialist",
+    "department": "Operations",
+    "imageUrl": "https://i.pravatar.cc/150?img=6"
+  },
+  {
+    "id": 107,
+    "firstName": "Dani",
+    "lastName": "Ramos",
+    "email": "dani.ramos@acmecorp.com",
+    "jobTitle": "Logistics Coordinator",
+    "department": "Operations",
+    "imageUrl": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 108,
+    "firstName": "T-800",
+    "lastName": "Model 101",
+    "email": "arnold@acmecorp.com",
+    "jobTitle": "Legacy System Support",
+    "department": "IT",
+    "imageUrl": "https://i.pravatar.cc/150?img=8"
+  }
+]

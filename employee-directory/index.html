@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Directory</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Employee Directory</h1>
+      <p class="subtitle">Find and connect with your colleagues</p>
+    </header>
+
+    <div class="controls">
+      <div class="search-wrapper">
+        <label for="searchInput" class="search-label">Search Employees</label>
+        <input 
+          type="text" 
+          id="searchInput" 
+          class="search-input" 
+          placeholder="Type to search by name..."
+          autocomplete="off"
+        >
+      </div>
+
+      <div class="department-filter-wrapper">
+        <label for="departmentFilterMain" class="search-label">Department</label>
+        <select id="departmentFilterMain" class="department-select">
+          <option value="">All Departments</option>
+        </select>
+      </div>
+
+      <div class="view-toggle">
+        <span class="toggle-label">View:</span>
+        <button id="gridViewBtn" class="toggle-btn active" aria-label="Grid view">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+            <rect x="2" y="2" width="6" height="6" rx="1"/>
+            <rect x="12" y="2" width="6" height="6" rx="1"/>
+            <rect x="2" y="12" width="6" height="6" rx="1"/>
+            <rect x="12" y="12" width="6" height="6" rx="1"/>
+          </svg>
+        </button>
+        <button id="tableViewBtn" class="toggle-btn" aria-label="Table view">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+            <rect x="2" y="3" width="16" height="3" rx="1"/>
+            <rect x="2" y="8" width="16" height="3" rx="1"/>
+            <rect x="2" y="13" width="16" height="3" rx="1"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="advanced-search">
+      <div class="advanced-search-header">
+        <h3>Advanced Search</h3>
+        <button id="clearFiltersBtn" class="clear-btn">Clear Filters</button>
+      </div>
+      <div class="advanced-filters">
+        <div class="filter-group">
+          <label for="departmentFilter" class="filter-label">Department</label>
+          <select id="departmentFilter" class="filter-select">
+            <option value="">All Departments</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="jobTitleFilter" class="filter-label">Job Title</label>
+          <input 
+            type="text" 
+            id="jobTitleFilter" 
+            class="filter-input" 
+            placeholder="Search by job title..."
+            autocomplete="off"
+          >
+        </div>
+        <div class="filter-group">
+          <label for="emailFilter" class="filter-label">Email</label>
+          <input 
+            type="text" 
+            id="emailFilter" 
+            class="filter-input" 
+            placeholder="Search by email..."
+            autocomplete="off"
+          >
+        </div>
+      </div>
+    </div>
+
+    <div id="employeeContainer" class="employee-grid">
+      <!-- Employees will be rendered here -->
+    </div>
+
+    <div id="noResults" class="no-results hidden">
+      <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="32" cy="32" r="30"/>
+        <path d="M32 20v16M32 44v.5"/>
+      </svg>
+      <p>No employees found matching that criteria.</p>
+      <p class="no-results-hint">Try adjusting your search terms</p>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
